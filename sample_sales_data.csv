@@ -1,0 +1,36 @@
+Date,Customer,Email,Product,Amount,Region
+01/15/2024,john smith,JOHN@ACME.COM,widget pro,"$1,250.00",west
+1-20-2024,Jane DOE,jane.doe@example.com,widget lite,875,East
+February 3 2024,BOB JONES,bob@jones.biz,Premium Service,"$3,400.00",SOUTH
+02/14/2024,alice wu,alice@startup.io,widget pro,950.50,west
+March 5 2024,Carlos Rivera,carlos@rivera.net,widget lite,700,east
+03/12/2024,Sarah Kim,,Premium Service,$2800,South
+3/28/2024,Tom Nguyen,tom@biz.com,widget pro,1100,WEST
+April 2 2024,Linda Patel,linda@patel.org,Widget Lite,825.00,EAST
+04/15/2024,MIKE CHEN,mike@chen.co,premium service,"$3,150",south
+04/22/2024,Emily Ross,emily@ross.com,Widget Pro,975,West
+05/01/2024,james white,james@white.net,widget lite,650,EAST
+May 9 2024,Olivia Brown,olivia@brown.io,Premium Service,$2950.00,South
+05/18/2024,DAVID LEE,david@lee.biz,WIDGET PRO,$1050,west
+5/25/2024,mia zhang,mia@zhang.com,Widget Lite,800,east
+06/03/2024,Noah Harris,noah@harris.net,Premium Service,"$3,200",SOUTH
+6/14/2024,Ava Martinez,,Widget Pro,1000,West
+06/22/2024,Liam Jackson,liam@jackson.org,widget lite,750.00,east
+07/04/2024,Sophia Wilson,sophia@wilson.co,PREMIUM SERVICE,$2900,south
+07/11/2024,mason moore,mason@moore.biz,Widget Pro,1150.00,WEST
+July 20 2024,Isabella Taylor,isa@taylor.net,widget lite,825,East
+08/01/2024,Ethan Anderson,ethan@anderson.com,Premium Service,$3050,South
+08/10/2024,Charlotte Thomas,charlotte@thomas.io,Widget Pro,$1075,west
+08/19/2024,Oliver Jackson,oliver@jackson.biz,Widget Lite,875.00,EAST
+09/02/2024,Amelia White,amelia@white.net,premium service,"$2,750",south
+09/15/2024,lucas harris,lucas@harris.co,WIDGET PRO,1025,West
+September 28 2024,Mia Clark,mia@clark.com,widget lite,700.00,east
+10/05/2024,HENRY LEWIS,henry@lewis.biz,Premium Service,$3300,SOUTH
+10/18/2024,EVELYN ROBINSON,evelyn@robinson.org,widget pro,1100,west
+10/27/2024,not-a-date,bad@email,Widget Lite,-50,???
+11/03/2024,Alexander Walker,alex@walker.net,PREMIUM SERVICE,$2950,South
+11/14/2024,Scarlett Hall,scarlett@hall.io,Widget Pro,$1050.00,WEST
+11/25/2024,Daniel Young,daniel@young.com,widget lite,825,east
+12/07/2024,Victoria King,victoria@king.biz,Premium Service,"$3,100",south
+12/19/2024,Joseph Wright,joseph@wright.net,Widget Pro,975.00,West
+12/28/2024,Grace Scott,grace@scott.co,widget lite,750,EAST
